@@ -1,0 +1,6 @@
+{
+  "name": "Expense Tracker",
+  "description": "A beautiful, premium, offline-first Expense Tracker app with charts, budgets, local data encryption, and Material 3 design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
